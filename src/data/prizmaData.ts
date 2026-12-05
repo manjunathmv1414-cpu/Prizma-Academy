@@ -1,11 +1,19 @@
+import heroClassroomImg from '../assets/images/hero_online_german_class_1795777026243.jpg';
+import journeyKidsImg from '../assets/images/journey_kids_german_1795777024464.jpg';
+import journeyStudentsImg from '../assets/images/journey_students_german_1795777026519.jpg';
+import journeyProfessionalsImg from '../assets/images/journey_professionals_german_1795777031118.jpg';
+import journeyImmigrationImg from '../assets/images/journey_immigration_german_1795777029085.jpg';
+import liveClassroomImg from '../assets/images/classroom_live_session_1795777028113.jpg';
+import globalGermanyImg from '../assets/images/global_germany_architecture_1795777032038.jpg';
+
 export const ASSETS = {
-  heroClassroom: '/src/assets/images/hero_online_german_class_1795777026243.jpg',
-  journeyKids: '/src/assets/images/journey_kids_german_1795777024464.jpg',
-  journeyStudents: '/src/assets/images/journey_students_german_1795777026519.jpg',
-  journeyProfessionals: '/src/assets/images/journey_professionals_german_1795777031118.jpg',
-  journeyImmigration: '/src/assets/images/journey_immigration_german_1795777029085.jpg',
-  liveClassroom: '/src/assets/images/classroom_live_session_1795777028113.jpg',
-  globalGermany: '/src/assets/images/global_germany_architecture_1795777032038.jpg',
+  heroClassroom: heroClassroomImg,
+  journeyKids: journeyKidsImg,
+  journeyStudents: journeyStudentsImg,
+  journeyProfessionals: journeyProfessionalsImg,
+  journeyImmigration: journeyImmigrationImg,
+  liveClassroom: liveClassroomImg,
+  globalGermany: globalGermanyImg,
 } as const;
 
 export type LearningCategoryId =
