@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --color-prizma-red: #C1121F;
+  --color-prizma-burgundy: #780000;
+  --color-prizma-cream: #FDF0D5;
+  --color-prizma-alabaster: #FBF7EE;
+  --color-prizma-navy: #003049;
+  --color-prizma-navy-deep: #002133;
+  --color-prizma-blue: #669BBC;
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #003049;
+    background-color: #FBF7EE;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #669BBC;
+    outline-offset: 2px;
+  }
+}
+
+@keyframes slowKenBurns {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.06) translate3d(-1.2%, -0.8%, 0);
+  }
+  100% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+.animate-ken-burns {
+  animation: slowKenBurns 26s ease-in-out infinite;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-ken-burns {
+    animation: none;
+  }
+}
